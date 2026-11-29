@@ -278,6 +278,15 @@
    "dhash": "e88696053d574f23",
    "why": "culled",
    "removed": "2026-11-22"
+  },
+  {
+   "id": "667fb639828f",
+   "source": "danbooru",
+   "permalink": "https://danbooru.donmai.us/posts/12292893",
+   "sha256": "667fb639828f6d85157b00fd8ba0a36c7ce4182c9b7ef738cce54146a1d19f28",
+   "dhash": "93b111446c7066e9",
+   "why": "culled",
+   "removed": "2026-11-29"
   }
  ]
 }
