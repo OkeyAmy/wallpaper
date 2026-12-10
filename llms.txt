@@ -1,9 +1,9 @@
 # Anime Wallpaper Archive
 
-> A curated, automatically synced archive of 2643 anime wallpapers,
+> A curated, automatically synced archive of 2650 anime wallpapers,
 > published as a static site at https://wallpapers.okeyamy.xyz and indexed by extracted colour palette.
 
-Last synced: 2026-12-09T20:23:58+00:00
+Last synced: 2026-12-10T22:18:40+00:00
 
 ## What it is
 
@@ -15,13 +15,13 @@ cookies, no profiles, no cross-site tracking.
 
 ## Collection
 
-- Total wallpapers: 2643
-- Desktop / ultrawide (landscape): 1105
-- Phone (portrait): 1538
+- Total wallpapers: 2650
+- Desktop / ultrawide (landscape): 1108
+- Phone (portrait): 1542
 - Maximum resolution: up to 3840x2160 (4K)
 - Format: WebP, quality 82, with a 640px thumbnail per item
 - Source feeds: Danbooru, manual ingest, Wallhaven
-- Character pages: 247 at https://wallpapers.okeyamy.xyz/w/<character> — Draco Malfoy, Frieren, Hakurei Reimu, Hatsune Miku, Gotoh Hitori, Artoria Pendragon, Raiden Shogun, Furina, Typhoeus, Yae Miko, Naruto, Typhon
+- Character pages: 248 at https://wallpapers.okeyamy.xyz/w/<character> — Draco Malfoy, Frieren, Hakurei Reimu, Hatsune Miku, Gotoh Hitori, Artoria Pendragon, Raiden Shogun, Furina, Typhoeus, Yae Miko, Naruto, Rio
 
 ## Distinctive feature
 
