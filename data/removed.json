@@ -296,6 +296,24 @@
    "dhash": "16962f262f171f1b",
    "why": "culled",
    "removed": "2026-12-06"
+  },
+  {
+   "id": "e77450c06846",
+   "source": "danbooru",
+   "permalink": "https://danbooru.donmai.us/posts/6670146",
+   "sha256": "e77450c06846b335e4b9190967ccb206e86e319fb760e40361b831921dd8fe8c",
+   "dhash": "969898d2c2e1f0ec",
+   "why": "culled",
+   "removed": "2026-12-13"
+  },
+  {
+   "id": "bbac18398d43",
+   "source": "danbooru",
+   "permalink": "https://danbooru.donmai.us/posts/6329860",
+   "sha256": "bbac18398d43cf87f36882bf31c4fe71fdcad426ce31850366ca9c293471b358",
+   "dhash": "f0c0d1d2c684f8eb",
+   "why": "culled",
+   "removed": "2026-12-13"
   }
  ]
 }
