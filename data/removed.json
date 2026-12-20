@@ -314,6 +314,15 @@
    "dhash": "f0c0d1d2c684f8eb",
    "why": "culled",
    "removed": "2026-12-13"
+  },
+  {
+   "id": "fdc0acb39672",
+   "source": "wallhaven",
+   "permalink": "https://wallhaven.cc/w/yx7jdk",
+   "sha256": "fdc0acb39672bdbfcbe310d70d6c0f2c2eab4987af613dccdc3dd151a41e3c4f",
+   "dhash": "0c0e0e380c0c0e0c",
+   "why": "culled",
+   "removed": "2026-12-20"
   }
  ]
 }
