@@ -1,9 +1,9 @@
 # Anime Wallpaper Archive
 
-> A curated, automatically synced archive of 2775 anime wallpapers,
+> A curated, automatically synced archive of 2778 anime wallpapers,
 > published as a static site at https://wallpapers.okeyamy.xyz and indexed by extracted colour palette.
 
-Last synced: 2026-12-23T13:31:39+00:00
+Last synced: 2026-12-24T13:35:23+00:00
 
 ## What it is
 
@@ -15,9 +15,9 @@ cookies, no profiles, no cross-site tracking.
 
 ## Collection
 
-- Total wallpapers: 2775
-- Desktop / ultrawide (landscape): 1206
-- Phone (portrait): 1569
+- Total wallpapers: 2778
+- Desktop / ultrawide (landscape): 1208
+- Phone (portrait): 1570
 - Maximum resolution: up to 3840x2160 (4K)
 - Format: WebP, quality 82, with a 640px thumbnail per item
 - Source feeds: Danbooru, manual ingest, Wallhaven
